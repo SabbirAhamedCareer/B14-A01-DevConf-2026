@@ -14,3 +14,406 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+/* nav bar css start here  */
+.header-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.nav-button ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.nav-button ul li {
+  list-style: none;
+}
+.nav-button ul li a {
+  text-decoration: none;
+  color: #0d0d10;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.nav-button ul li a:hover {
+  color: #2f4bf0;
+  transition: 0.3s;
+}
+
+.nav-btn a {
+  text-decoration: none;
+  color: white;
+  padding: 20px 35px;
+  background-color: #2f4bf0;
+  font-weight: 600;
+  border-radius: 10px;
+  font-size: 16px;
+  border: #fff solid 3px;
+}
+.nav-btn a:hover {
+  background-color: #fff;
+  color: #2f4bf0;
+  transition: 0.4s;
+  border: #2f4bf0 solid 3px;
+  border-radius: 10px;
+}
+/* nav bar css end here  */
+
+/* hero rea css start here  */
+.hero-area {
+  background-image:
+    linear-gradient(rgba(13, 13, 16, 0.75), rgba(13, 13, 16, 0.75)),
+    url("./assets/banner.jpg");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-area h1 {
+  font-size: 80px;
+}
+.hero-area p {
+  font-size: 18px;
+  font-weight: 400;
+  width: 60%;
+}
+.hero-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.button-div a {
+  text-decoration: none;
+  color: white;
+  padding: 20px 42px;
+  background-color: #2f4bf0;
+  font-weight: 600;
+  border-radius: 10px;
+  font-size: 22px;
+}
+/* hero rea css end here  */
+
+/* speaker area css start here  */
+.speaker {
+  margin-top: 100px;
+}
+.speaker-title h1 {
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+.speaker-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.speaker-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+}
+.speaker-photo img {
+  width: 100%;
+}
+.speaker-info {
+  margin: 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.speaker-info h3 {
+  font-weight: 600;
+  font-size: 22px;
+}
+.speaker-position {
+  color: #2f4bf0;
+  font-size: 16px;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+/* speaker area css end here  */
+
+/* pricing area css start here  */
+.pricing {
+  margin-top: 100px;
+}
+.pricing-title {
+  text-align: center;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-direction: column;
+}
+.pricing-title h1 {
+  font-size: 48px;
+  font-weight: 600;
+}
+.pricing-title p {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.pricing-grid {
+  display: flex;
+  justify-content: space-between;
+}
+.pricing-card {
+  width: 340px;
+  border-radius: 10px;
+  padding: 26px;
+  text-align: left;
+  border: 1px solid #e5e5e5;
+}
+
+.pricing-card.pro {
+  background-color: #0d1424;
+  border: none;
+  color: #ffffff;
+  padding: 32px;
+}
+.pricing-card .plan-name {
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #888888;
+}
+
+.pricing-card.pro .plan-name {
+  color: #9aa5c9;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: bold;
+  margin: 8px 0 4px 0;
+}
+
+.person {
+  font-size: 13px;
+  color: #888888;
+  margin-bottom: 20px;
+}
+
+.pricing-card.pro .person {
+  color: #9aa5c9;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+  border-top: 1px solid #eeeeee;
+  padding-top: 16px;
+}
+.pricing-card .pro ul {
+  border-top: 1px solid #263156;
+}
+
+.pricing-card li {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+
+.pricing-card button {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .pricing-card.standard button,
+  .pricing-card.team button {
+    background-color: #ffffff;
+    border: 1px solid #2f4bf0;
+    color: #2f4bf0;
+  }
+
+  .pricing-card.pro button {
+    background-color: #2f4bf0;
+    border: none;
+    color: #ffffff;
+  }
+
+/* pricing area css end here  */
+
+/* ---------- HACKATHON ARENA (new section) ---------- */
+
+
+
+.ai-work{
+    margin-top: 50px;
+}
+
+.hackathon-section {
+  background-color: #0d0d10;
+  border-radius: 12px;
+  padding: 60px 50px;
+  /* margin: 0 auto 90px auto; */
+  /* width: 1000px; */
+  text-align: center;
+}
+
+.hackathon-tag {
+  display: inline-block;
+  background-color: #1c2440;
+  color: #7c93ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.hackathon-section h2 {
+  color: #ffffff;
+  font-size: 36px;
+  margin: 0 0 14px 0;
+}
+
+.hackathon-section p.intro {
+  color: #b3b8c9;
+  font-size: 15px;
+  width: 620px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+  text-align: left;
+}
+
+.timeline-step {
+  width: 220px;
+  border-left: 3px solid #2f4bf0;
+  padding-left: 16px;
+}
+
+.timeline-step .step-time {
+  color: #7c93ff;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.timeline-step .step-title {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.timeline-step .step-desc {
+  color: #9aa1b8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.prize-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.prize-card {
+  width: 220px;
+  background-color: #151b30;
+  border: 1px solid #263156;
+  border-radius: 8px;
+  padding: 22px 0;
+}
+
+.prize-card .medal {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: #7c93ff;
+  margin-bottom: 8px;
+}
+
+.prize-card .amount {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.prize-card .team-label {
+  color: #9aa1b8;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.hackathon-section .register-btn {
+  padding: 15px 34px;
+  font-size: 15px;
+}
+
+
+
+
+
+/* footer area css */
+.footer-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.logo img{
+  width: 100%;
+}
+
+.social-icons{
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a{
+    width: 42px;
+    height: 42px;
+    background-color: #2563eb;
+    color: #fff;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    font-size: 18px;
+
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover{
+    background: #2563eb;
+    transform: translateY(-4px);
+}
+
+
+.copyright{
+    text-align: center;
+    padding: 20px;
+}
